@@ -1,0 +1,2 @@
+# Detecção de Anomalias em Transações em Python
+Projeto simples em Python para detecção de anomalias em transações financeiras. Utiliza estatística básica (média, desvio padrão e Z-Score) para identificar valores fora do padrão que podem indicar possíveis fraudes ou comportamentos suspeitos.  O objetivo é demonstrar conceitos introdutórios de Data Science e análise de dados de forma prática e leve.
